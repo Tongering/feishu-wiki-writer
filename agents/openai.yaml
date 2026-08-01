@@ -1,0 +1,4 @@
+interface:
+  display_name: "飞书文档写入"
+  short_description: "按现有结构补充和美化飞书 Wiki 文档"
+  default_prompt: "使用 $feishu-wiki-writer 读取本地 Markdown 或网页资料，基于目标飞书文档现有结构补充内容，写入后校验并统一美化。"
